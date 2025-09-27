@@ -7,6 +7,7 @@
     <meta name="description" content="Quiz interativo para programadores">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -100,12 +101,11 @@
         </section>
         <!--Pergunta 8: imagem-->
         <section>
-            <h2>Qual linguagem de programação é representada pelo logotipo abaixo</h2>
+            <h2>Pergunta 8: Qual linguagem de programação é representada pelo logotipo abaixo</h2>
             <figure>
                 <img src="java.png" alt="logotipo de uma xícara de café fumegante"><br>
                 <figurecaption>FIGURA 1: Logotipo da linguagem de programação</figurecaption>
             </figure>         
-            <br>
             <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta aqui">
         </section>
         <!--Tabela de programação-->
@@ -159,22 +159,20 @@
                 <li>Java</li>
             </ol>
             </details>
-            <br>
         </section>
         <!--Formulário de feedback-->
         <section>
             <fieldset>
                 <legend>Nos dê o seu Feedback</legend>
             <form>
-                <label for="nome">Nome:</label>
+                <label for="nome">Nome:</label> <br>
                 <input type="text" id="nome" name="nome" placeholder="Digite seu nome"> 
                 <br>
-                <label for="email">email:</label> 
-                <input type="email" id="email" name="email" placeholder="Digite seu email"> 
-                <br>
+                <label for="email">e-mail:</label> <br>
+                <input type="email" id="email" name="email" placeholder="Digite seu email"> <br>
                 <label for="comentarios">Comentários:</label> <br>
                 <textarea id="comentarios" name="comentarios" rows="4" cols="20" 
-                placeholder="Digite seu feedback"></textarea>
+                placeholder="Digite seu feedback"></textarea> <br>
                 <button onclick="alert('Feedback eviado!')">Enviar</button>
             </form>         
             </fieldset>
